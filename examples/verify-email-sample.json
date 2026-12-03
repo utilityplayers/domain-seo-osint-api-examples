@@ -1,0 +1,14 @@
+{
+  "email": "hello@apify.com",
+  "syntaxValid": true,
+  "isFreeProvider": false,
+  "isDisposable": false,
+  "isRoleBased": true,
+  "hasMx": true,
+  "hasSpf": true,
+  "hasDmarc": true,
+  "deliverability": "risky",
+  "confidenceScore": 80,
+  "mxRecords": [],
+  "reasons": []
+}

@@ -1,0 +1,40 @@
+{
+  "success": true,
+  "domain": "cloudflare.com",
+  "records": {
+    "A": [
+      "104.16.132.229",
+      "104.16.133.229"
+    ],
+    "AAAA": [],
+    "MX": [
+      {
+        "priority": 5,
+        "exchange": "mxa-canary.global.inbound.cf-emailsecurity.net"
+      },
+      {
+        "priority": 5,
+        "exchange": "mxb-canary.global.inbound.cf-emailsecurity.net"
+      },
+      {
+        "priority": 10,
+        "exchange": "mxa.global.inbound.cf-emailsecurity.net"
+      },
+      {
+        "priority": 10,
+        "exchange": "mxb.global.inbound.cf-emailsecurity.net"
+      }
+    ],
+    "TXT": [],
+    "NS": [],
+    "CNAME": [],
+    "CAA": []
+  },
+  "spf": [
+    "v=spf1 ip4:199.15.212.0/22 ip4:173.245.48.0/20 include:_spf.google.com include:spf1.mcsv.net include:spf.mandrillapp.com include:mail.zendesk.com include:stspg-customer.com include:_spf.salesforce.com -all"
+  ],
+  "dmarc": [],
+  "hasSpf": true,
+  "hasDmarc": true,
+  "mailProvider": "Custom / Other"
+}

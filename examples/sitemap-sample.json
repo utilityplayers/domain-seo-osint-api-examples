@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "domain": "cloudflare.com",
+  "robotsTxt": {
+    "found": true,
+    "crawlDelay": null,
+    "sitemapDeclarations": [
+      "https://www.cloudflare.com/sitemap.xml"
+    ]
+  },
+  "sitemaps": [
+    {
+      "url": "https://www.cloudflare.com/sitemap.xml",
+      "type": "urlset",
+      "urlCount": 947,
+      "ok": true
+    }
+  ],
+  "urlCount": 947,
+  "sampleUrls": [
+    "https://www.cloudflare.com/",
+    "https://www.cloudflare.com/plans",
+    "https://www.cloudflare.com/products"
+  ]
+}

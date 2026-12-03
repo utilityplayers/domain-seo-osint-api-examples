@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "url": "https://www.cloudflare.com/",
+  "requestedUrl": "https://www.cloudflare.com",
+  "status": 200,
+  "responseTimeMs": 92,
+  "seoScore": 92,
+  "grade": "A",
+  "issues": [],
+  "title": {
+    "value": "Cloudflare: Build for the agent era",
+    "length": 35
+  },
+  "metaDescription": {
+    "value": null,
+    "length": 0
+  },
+  "headings": {
+    "counts": {
+      "1": 2,
+      "2": 4,
+      "3": 12,
+      "4": 9,
+      "5": 0,
+      "6": 24
+    },
+    "texts": {}
+  },
+  "wordCount": 1030,
+  "https": true
+}

@@ -1,0 +1,47 @@
+{
+  "success": true,
+  "domain": "cloudflare.com",
+  "requestedUrl": "https://cloudflare.com",
+  "rdap": {
+    "success": true,
+    "domain": "cloudflare.com",
+    "registrar": "Cloudflare, Inc.",
+    "createdDate": "2009-02-17T22:07:54.000Z",
+    "expirationDate": "2033-02-17T22:07:54.000Z",
+    "domainAgeDays": 6497,
+    "daysUntilExpiry": 2268,
+    "dnssec": true
+  },
+  "dns": {
+    "success": true,
+    "domain": "cloudflare.com",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "mailProvider": "Custom / Other"
+  },
+  "http": {
+    "url": "https://www.cloudflare.com/",
+    "status": 200,
+    "responseTimeMs": 109,
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "redirectChain": [],
+  "techStack": {
+    "technologies": [
+      "Cloudflare",
+      "Astro",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Shopify",
+      "HubSpot",
+      "Zendesk"
+    ],
+    "count": 7,
+    "categories": {}
+  },
+  "securityHeaders": {
+    "grade": "A",
+    "checks": []
+  }
+}

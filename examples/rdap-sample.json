@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "domain": "cloudflare.com",
+  "registrar": "Cloudflare, Inc.",
+  "createdDate": "2009-02-17T22:07:54.000Z",
+  "expirationDate": "2033-02-17T22:07:54.000Z",
+  "domainAgeDays": 6497,
+  "daysUntilExpiry": 2268,
+  "dnssec": true,
+  "nameservers": []
+}

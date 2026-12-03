@@ -1,0 +1,84 @@
+{
+  "success": true,
+  "url": "https://www.iana.org/domains/reserved",
+  "title": "IANA-managed Reserved Domains",
+  "headings": [
+    {
+      "level": 1,
+      "text": "IANA-managed Reserved Domains",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Example domains",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Test IDN top-level domains",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Policy-reserved domains",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Other Special-Use Domains",
+      "id": null
+    }
+  ],
+  "headingCounts": {
+    "1": 1,
+    "2": 4,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+  },
+  "links": {
+    "counts": {
+      "internal": 4,
+      "external": 3,
+      "nofollow": 0,
+      "mailto": 0,
+      "other": 0,
+      "total": 7
+    },
+    "internal": [
+      {
+        "href": "https://www.iana.org/go/rfc2606",
+        "text": "RFC 2606",
+        "nofollow": false
+      },
+      {
+        "href": "https://www.iana.org/go/rfc6761",
+        "text": "RFC 6761",
+        "nofollow": false
+      },
+      {
+        "href": "https://www.iana.org/assignments/special-use-domain-names",
+        "text": "Special-Use Domain Names",
+        "nofollow": false
+      }
+    ],
+    "external": [
+      {
+        "href": "https://www.icann.org/en/announcements/details/successful-evaluations-of-test-idn-tlds-31-1-2008-en",
+        "text": "IDN Evaluation",
+        "nofollow": false
+      },
+      {
+        "href": "http://www.icann.org/",
+        "text": "ICANN",
+        "nofollow": false
+      },
+      {
+        "href": "http://www.icann.org/en/registries/agreements.htm",
+        "text": "contractual limitations",
+        "nofollow": false
+      }
+    ]
+  }
+}

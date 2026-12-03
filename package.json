@@ -1,0 +1,11 @@
+{
+  "name": "domain-seo-osint-api-examples",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Python/Node/cURL starters for RapidAPI domain WHOIS RDAP, DNS, tech stack, SEO audit, sitemap, and email MX/SPF/DMARC verification.",
+  "engines": {
+    "node": ">=18"
+  }
+}

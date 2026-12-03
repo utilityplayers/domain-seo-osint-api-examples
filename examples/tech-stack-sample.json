@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "url": "https://github.com/",
+  "requestedUrl": "https://github.com",
+  "status": 200,
+  "server": "cloudflare",
+  "poweredBy": null,
+  "technologies": [
+    "Cloudflare",
+    "Contentful",
+    "Google Analytics",
+    "Amazon Web Services"
+  ],
+  "count": 4,
+  "categories": {},
+  "securityHeaders": {
+    "score": 80,
+    "grade": "B",
+    "checks": [],
+    "headers": {
+      "server": "cloudflare",
+      "x-powered-by": null
+    }
+  }
+}
