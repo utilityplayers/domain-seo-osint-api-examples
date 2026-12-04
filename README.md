@@ -6,24 +6,49 @@ Sister toolkit (YouTube transcripts, web-to-Markdown for RAG, n8n workflows): [l
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![RapidAPI](https://img.shields.io/badge/RapidAPI-free%20tier-00B8A9.svg)](#get-your-free-rapidapi-key)
+[![Apify](https://img.shields.io/badge/Apify-Store-76d813.svg)](https://apify.com/toolman98/website-contact-email-verifier)
 [![OSINT](https://img.shields.io/badge/use-OSINT%20%2F%20SEO%20%2F%20B2B-111.svg)](#endpoint-reference-do-not-guess)
 
 ## APIs covered
 
-| API | RapidAPI docs | Gateway host | Endpoints |
-| --- | --- | --- | --- |
-| Domain WHOIS RDAP, DNS & Tech Stack API | [docs](https://rapidapi.com/toolman98-toolman98-default/api/domain-whois-rdap-dns-tech-stack-api) | `domain-whois-rdap-dns-tech-stack-api.p.rapidapi.com` | `GET /v1/rdap`, `GET /v1/dns`, `GET /v1/tech-stack`, `GET /v1/full-report` |
-| Website SEO, Meta, Sitemap & Audit API | [docs](https://rapidapi.com/toolman98-toolman98-default/api/website-seo-meta-sitemap-audit-api) | `website-seo-meta-sitemap-audit-api.p.rapidapi.com` | `GET /v1/audit`, `GET /v1/sitemap`, `GET /v1/headings-links` |
-| Website Contact Extractor & Email Verifier API | [docs](https://rapidapi.com/toolman98-toolman98-default/api/website-contact-extractor-email-verifier-api) | `website-contact-extractor-email-verifier-api.p.rapidapi.com` | `GET /v1/verify-email`, `POST /v1/verify-emails` (max 50) |
+| API | RapidAPI listing (subscribe) | Apify Store (no-code) | Gateway host | Endpoints |
+| --- | --- | --- | --- | --- |
+| Domain WHOIS RDAP, DNS & Tech Stack API | [Subscribe](https://rapidapi.com/toolman98-toolman98-default/api/domain-whois-rdap-dns-tech-stack-api) · [Pricing](https://rapidapi.com/toolman98-toolman98-default/api/domain-whois-rdap-dns-tech-stack-api/pricing) | — (RapidAPI only; no Store Actor) | `domain-whois-rdap-dns-tech-stack-api.p.rapidapi.com` | `GET /v1/rdap`, `GET /v1/dns`, `GET /v1/tech-stack`, `GET /v1/full-report` |
+| Website SEO, Meta, Sitemap & Audit API | [Subscribe](https://rapidapi.com/toolman98-toolman98-default/api/website-seo-meta-sitemap-audit-api) · [Pricing](https://rapidapi.com/toolman98-toolman98-default/api/website-seo-meta-sitemap-audit-api/pricing) | — (RapidAPI only; no Store Actor) | `website-seo-meta-sitemap-audit-api.p.rapidapi.com` | `GET /v1/audit`, `GET /v1/sitemap`, `GET /v1/headings-links` |
+| Website Contact Extractor & Email Verifier API | [Subscribe](https://rapidapi.com/toolman98-toolman98-default/api/website-contact-extractor-email-verifier-api) · [Pricing](https://rapidapi.com/toolman98-toolman98-default/api/website-contact-extractor-email-verifier-api/pricing) | [Store](https://apify.com/toolman98/website-contact-email-verifier) — **$0.0008 / domain** + **$0.0004 / email** | `website-contact-extractor-email-verifier-api.p.rapidapi.com` | `GET /v1/verify-email`, `POST /v1/verify-emails` (max 50) |
 
 ## Get your free RapidAPI key
 
-1. Open a docs link above and subscribe to the **Basic (free)** plan.
+1. Open a **Subscribe** link in the table above (or its Pricing page) and subscribe to the **Basic (free)** plan.
 2. Copy `X-RapidAPI-Key` from the RapidAPI dashboard.
 3. `cp .env.example .env` and paste the key. **Never commit `.env`.**
 
 ```bash
 export RAPIDAPI_KEY=YOUR_RAPIDAPI_KEY
+```
+
+## 10-second curl
+
+After the key is in your shell, pull a live RDAP/WHOIS record:
+
+```bash
+curl -sS "https://domain-whois-rdap-dns-tech-stack-api.p.rapidapi.com/v1/rdap?domain=cloudflare.com" \
+  -H "X-RapidAPI-Key: $RAPIDAPI_KEY" \
+  -H "X-RapidAPI-Host: domain-whois-rdap-dns-tech-stack-api.p.rapidapi.com"
+```
+
+SEO audit, sitemap, tech-stack, and email verification one-liners are in [`curl/examples.sh`](curl/examples.sh).
+
+## No-code on Apify Store
+
+Email and website-contact enrichment also has a no-code entry on Apify Store: [Website Contact Extractor & Email Verifier](https://apify.com/toolman98/website-contact-email-verifier) (console: [LUG8CASNaBpWBmoK3](https://console.apify.com/actors/LUG8CASNaBpWBmoK3)). Week-1 icebreaker pricing is **$0.0008 per domain** + **$0.0004 per email** (plus the platform start fee). Domain WHOIS/RDAP and SEO Audit stay on RapidAPI — there is no Store Actor for those two listings.
+
+Optional Actor curl (uses an [Apify API token](https://console.apify.com/settings/integrations), never commit it):
+
+```bash
+curl -sS "https://api.apify.com/v2/acts/toolman98~website-contact-email-verifier/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"startUrls":[{"url":"https://apify.com"}],"emails":["hello@apify.com"],"verifyEmails":true}'
 ```
 
 ### Updating RapidAPI Hub links (one-line replace)
